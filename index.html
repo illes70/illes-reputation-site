@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ille's – Reputation Management</title>
+  <script src="widget/reputation-widget.js" defer></script>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -29,6 +30,24 @@
       color: #0073e6;
       text-decoration: none;
     }
+    .hero-cta {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background-color: #0073e6;
+      color: white;
+      font-weight: bold;
+    }
+    .hero-cta:hover {
+      background-color: #005bb8;
+    }
+    #reputation-check {
+      scroll-margin-top: 16px;
+    }
+    #reputation-check illes-reputation-widget {
+      margin-top: 20px;
+    }
     footer {
       background-color: #eee;
       text-align: center;
@@ -41,6 +60,7 @@
   <header>
     <h1>Ille’s – Reputation Management</h1>
     <p><em>We build, protect, and strengthen your online reputation.</em></p>
+    <a class="hero-cta" href="#reputation-check">Take the free 2-minute reputation check →</a>
   </header>
 
   <section>
@@ -68,6 +88,12 @@
       <li>Full confidentiality</li>
       <li>Results-focused approach</li>
     </ul>
+  </section>
+
+  <section id="reputation-check">
+    <h2>Free Reputation Check</h2>
+    <p>Find out in two minutes how your online reputation looks to a potential client and what to fix first, or calculate how many reviews it takes to lift your star rating.</p>
+    <illes-reputation-widget lang="en"></illes-reputation-widget>
   </section>
 
   <section>
