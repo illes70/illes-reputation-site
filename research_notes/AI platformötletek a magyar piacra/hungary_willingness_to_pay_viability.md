@@ -260,7 +260,7 @@ How the counts compare with the benchmarks:
 - HUF 1bn at HUF 4,990 needs 21,209 subscribers — the whole 444 Kör base at end-2022 (about 21,000), at a price above the typical per-service budget.
 - HUF 1bn at HUF 2,990 needs 35,396 — about 84% of the number of taxpayers who gave Partizán a costless 1% designation (42,000).
 - HUF 1bn at HUF 1,990 needs 53,183 — more than those 42,000 donors, and about 7.6% of RTL+'s base, which was built on Champions League rights.
-- HUF 500M at HUF 2,990 needs 17,698 — close to 444's base after its first 16 months.
+- HUF 500M at HUF 2,990 needs 17,698 — about 84% of the base 444 had reached some 16 months after launching its membership (about 21,000 at end-2022).
 - HUF 100M at HUF 2,990 needs 3,540 — about 0.17% of the estimated 2.03 million generative-AI users and 4–10% of the estimated 35,000–100,000 Hungarians who pay for any AI subscription (section 1 estimate, low confidence).
 - HUF 1bn at HUF 4,990 would require 21–61% of that estimated pool of AI payers.
 - Selling through app stores raises every count by 18% at a 15% commission and by 43% at 30% (commission rates are unverified background values).
